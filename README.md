@@ -24,8 +24,6 @@
 | Section 10: Cost Optimization | 10 | Practical cost reduction |
 | Section 11: Practical Scenarios | 10 | Real-world problem solving |
 
-**Evaluation Focus**: Practical integration skills (25%), RAG/LLM expertise (20%), and ability to work with legacy systems (20%) are weighted most heavily.
-
 ---
 
 ## Instructions for Candidates
