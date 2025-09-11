@@ -98,11 +98,27 @@
 
 ---
 
-### Q2.2: How would you handle long-running data processing tasks in a web application? (8 points)
+### Q2.2: **[CODING QUESTION]** Implement a system for handling long-running data processing tasks in a web application. (8 points)
+
+Implement a complete job queue system that includes:
+- Task queue setup using Celery, Redis Queue, or similar
+- Background worker implementation
+- Progress tracking and status updates
+- Error handling and retry logic
+- REST API endpoints for job submission and status checking
+- Example long-running task (e.g., processing large dataset, generating reports)
 
 **Your Answer**:
-```
-[Please provide your response here, including code examples if relevant]
+```python
+# IMPORTANT: Create a separate .py file for this implementation
+# Provide your complete working code in the script file
+# Include:
+# 1. Queue configuration and setup
+# 2. Worker implementation
+# 3. Task definitions with progress tracking
+# 4. API endpoints for job management
+# 5. Error handling and retry mechanisms
+# 6. Example usage and testing
 ```
 
 ---
@@ -271,11 +287,59 @@ Create a RAG retrieval system that includes:
 
 ---
 
-### Q7.3: You discover the existing system has hardcoded parameters everywhere. How do you refactor this for configurability? (8 points)
+### Q7.3: **[CODING QUESTION]** Refactor a legacy system with hardcoded parameters for proper configurability. (8 points)
+
+Given the following sample code with multiple hardcoded values, refactor it to use proper configuration management:
+
+```python
+# SAMPLE LEGACY CODE TO REFACTOR:
+class DataProcessor:
+    def __init__(self):
+        self.db_host = "localhost"
+        self.db_port = 5432
+        self.db_name = "production_db"
+        self.api_key = "sk-1234567890abcdef"
+        self.max_retries = 3
+        self.timeout = 30
+        self.batch_size = 100
+        
+    def process_data(self, data):
+        url = "https://api.example.com/v1/process"
+        headers = {"Authorization": "Bearer sk-1234567890abcdef"}
+        
+        if len(data) > 100:  # hardcoded batch size
+            raise ValueError("Batch too large")
+            
+        for i in range(3):  # hardcoded retry count
+            try:
+                response = requests.post(url, json=data, timeout=30)
+                if response.status_code == 200:
+                    return response.json()
+            except:
+                time.sleep(5)  # hardcoded wait time
+        
+        return None
+```
+
+Refactor this code with:
+- Environment variables for sensitive data
+- Configuration files (YAML/JSON/TOML)
+- Configuration classes with validation
+- Dependency injection patterns
+- Default values with overrides
+- Configuration hot-reloading capability
 
 **Your Answer**:
-```
-[Please provide your response here, including code examples if relevant]
+```python
+# IMPORTANT: Create a separate .py file for this implementation
+# Provide your complete refactored code in the script file
+# Include:
+# 1. Configuration management setup
+# 2. Environment variable handling
+# 3. Config file parsing
+# 4. Refactored classes with dependency injection
+# 5. Validation and error handling
+# 6. Example usage showing configuration flexibility
 ```
 
 ---
