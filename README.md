@@ -354,10 +354,10 @@ Create a RAG retrieval system that includes:
 Before submitting, please ensure:
 - [ ] All questions have been answered
 - [ ] Code examples are properly formatted
+- [ ] Scripts if used are properly formatted and organised in the repository
 - [ ] Contact information is complete
 - [ ] File is saved as `AI_SCIENTIST_INTERVIEW_CANDIDATE_RESPONSE_[YourName].md`
 - [ ] Committed to your GitHub repository
-- [ ] Repository link shared with the hiring team
 
 ---
 
