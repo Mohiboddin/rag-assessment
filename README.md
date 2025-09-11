@@ -28,12 +28,15 @@
 
 ## Instructions for Candidates
 
-1. Please provide thoughtful, detailed responses to each question below
-2. Include code examples where relevant and for questions that require working code feel free to submit scripts in the same repository. You may design the structure of the repository as you see fit.
-3. Feel free to use markdown formatting for better readability
-4. Save your responses in this file and submit via GitHub
-5. There is a strict 6 hour time limit for this assessment. 
-6. Focus on demonstrating your practical experience and problem-solving approach
+1. **DO NOT edit this README file directly** - it is the assessment template
+2. Create a new file named `AI_SCIENTIST_INTERVIEW_CANDIDATE_RESPONSE_[YourName].md` for your written responses (copy this template as a starting point)
+3. Provide thoughtful, detailed responses to each question in your response file
+4. For coding questions, create separate script files in the repository. You may organize the repository structure as you see fit
+5. Include code examples in your response file where relevant, and reference your script files when applicable
+6. Use markdown formatting in your response file for better readability (e.g., code blocks, headers, lists)
+7. There is a strict 6 hour time limit for this assessment
+8. Submit everything via GitHub by committing to your repository
+9. Focus on demonstrating your practical experience and problem-solving approach
 
 ---
 
