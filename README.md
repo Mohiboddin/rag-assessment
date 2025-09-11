@@ -8,13 +8,13 @@
 
 ## Scoring Overview
 
-**Total Points**: 200 points
+**Total Points**: 210 points
 
 | Section | Points | Focus Area |
 |---------|--------|------------|
 | Section 1: RAG System & LLM Expertise | 30 | Core RAG knowledge and optimization |
 | Section 2: System Architecture & Integration | 25 | API design and scalability |
-| Section 3: Full-Stack Implementation | 25 | Practical coding skills |
+| Section 3: Full-Stack Implementation | 35 | Practical coding skills |
 | Section 4: Problem-Solving & Optimization | 20 | Debugging and performance |
 | Section 5: System Thinking & Architecture | 15 | Advanced architecture concepts |
 | Section 6: LLM Fine-tuning for RAG | 25 | Fine-tuning strategies and deployment |
@@ -115,7 +115,7 @@
 
 ## Section 3: Full-Stack Implementation (25 points)
 
-### Q3.1: Implement a React component that displays real-time processing status for multiple concurrent jobs. (13 points)
+### Q3.1: Implement a React component that displays real-time processing status for multiple concurrent jobs. (10 points)
 
 **Your Answer**:
 ```typescript
@@ -124,11 +124,34 @@
 
 ---
 
-### Q3.2: Write a Python function for intelligent document chunking that preserves context. (12 points)
+### Q3.2: Write a Python function for intelligent document chunking that preserves context. (10 points)
 
 **Your Answer**:
 ```python
 # Please provide your implementation here
+```
+
+---
+
+### Q3.3: Implement a Python-based RAG retrieval system with hybrid search and metadata filtering. (15 points)
+
+Create a RAG retrieval system that includes:
+- Vector embeddings generation and storage
+- Hybrid search combining dense and sparse retrieval  
+- Metadata filtering capabilities (company, date, document type)
+- Result reranking based on relevance
+- Efficient batch processing for document ingestion
+
+**Your Answer**:
+```python
+# Please provide your implementation here
+# Include:
+# 1. Document ingestion and embedding generation
+# 2. Vector store setup (you may use any vector database)
+# 3. Hybrid search implementation
+# 4. Metadata filtering logic
+# 5. Reranking mechanism
+# 6. Example usage with sample queries
 ```
 
 ---
