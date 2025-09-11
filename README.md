@@ -118,25 +118,27 @@
 
 ## Section 3: Full-Stack Implementation (25 points)
 
-### Q3.1: Implement a React component that displays real-time processing status for multiple concurrent jobs. (10 points)
+### Q3.1: **[CODING QUESTION]** Implement a React component that displays real-time processing status for multiple concurrent jobs. (10 points)
 
 **Your Answer**:
 ```typescript
-// Please provide your implementation here
+// IMPORTANT: Create a separate .tsx or .ts file for this implementation
+// Provide your complete working code in the script file
 ```
 
 ---
 
-### Q3.2: Write a Python function for intelligent document chunking that preserves context. (10 points)
+### Q3.2: **[CODING QUESTION]** Write a Python function for intelligent document chunking that preserves context. (10 points)
 
 **Your Answer**:
 ```python
-# Please provide your implementation here
+# IMPORTANT: Create a separate .py file for this implementation
+# Provide your complete working code in the script file
 ```
 
 ---
 
-### Q3.3: Implement a Python-based RAG retrieval system with hybrid search and metadata filtering. (15 points)
+### Q3.3: **[CODING QUESTION]** Implement a Python-based RAG retrieval system with hybrid search and metadata filtering. (15 points)
 
 Create a RAG retrieval system that includes:
 - Vector embeddings generation and storage
@@ -147,7 +149,8 @@ Create a RAG retrieval system that includes:
 
 **Your Answer**:
 ```python
-# Please provide your implementation here
+# IMPORTANT: Create a separate .py file for this implementation
+# Provide your complete working code in the script file
 # Include:
 # 1. Document ingestion and embedding generation
 # 2. Vector store setup (you may use any vector database)
@@ -237,11 +240,13 @@ Create a RAG retrieval system that includes:
 
 ---
 
-### Q6.3: Implement a training loop for fine-tuning an LLM with LoRA for better retrieval-augmented generation. (8 points)
+### Q6.3: **[CODING QUESTION]** Implement a training loop for fine-tuning an LLM with LoRA for better retrieval-augmented generation. (8 points)
 
 **Your Answer**:
 ```python
-# Please provide your implementation here, including LoRA configuration and training logic
+# IMPORTANT: Create a separate .py file for this implementation
+# Provide your complete working code in the script file
+# Include LoRA configuration and training logic
 ```
 
 ---
@@ -277,15 +282,16 @@ Create a RAG retrieval system that includes:
 
 ## Section 8: API Development & Frontend Integration (20 points)
 
-### Q8.1: Design and implement a REST API endpoint that triggers a long-running RAG evaluation and provides real-time updates to a React frontend. (12 points)
+### Q8.1: **[CODING QUESTION]** Design and implement a REST API endpoint that triggers a long-running RAG evaluation and provides real-time updates to a React frontend. (12 points)
 
 **Your Answer**:
 ```python
-# Please provide your Python backend implementation here
+# IMPORTANT: Create separate files for backend and frontend implementations
+# Provide your complete backend implementation in a .py file
 ```
 
 ```typescript
-// Please provide your React frontend implementation here
+// Provide your complete frontend implementation in a .tsx or .ts file
 ```
 
 ---
