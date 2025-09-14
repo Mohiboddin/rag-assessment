@@ -249,6 +249,8 @@ Create a RAG retrieval system that includes:
 # 4. Metadata filtering logic
 # 5. Reranking mechanism
 # 6. Example usage with sample queries
+
+# The answer is in ./Q3/3.3 folder
 ```
 
 ---
