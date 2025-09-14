@@ -205,6 +205,8 @@ Partition or shard vector data across multiple nodes to share indexing and query
 ```typescript
 // IMPORTANT: Create a separate .tsx or .ts file for this implementation
 // Provide your complete working code in the script file
+
+// The answer is in ./Q3/3.1 folder
 ```
 
 ---
